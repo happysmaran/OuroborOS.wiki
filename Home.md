@@ -28,14 +28,14 @@ Buildroot was chosen for its ability to generate a minimal, high-performance roo
 * **Platform:** QEMU x86_64 (Standard PC)
 * **Support Detail:** This platform is natively supported by Buildroot via the `qemu_x86_64_defconfig`. 
 * **Sourcing:** I will be sourcing the hardware virtually via QEMU; no physical boards are requested, but this can all run on one.
-
+In other words, this hardware platform just uses the Buildroot system we have been using in all of the previous assignments so far, just x64 based rather than arm64 based.
 ---
 
 ## Open Source Projects Used
 * **BusyBox:** For the lightweight `syslogd` implementation and standard shell utilities (rm, echo, cat).
 * **Standard C Library (glibc/uClibc-ng):** For the watchdog daemon implementation.
 * **Procps-ng:** To monitor system processes during the destruction sequence.
-
+All three of these libraries are standard and come with Buildroot, which can be found here: https://github.com/buildroot/buildroot
 ---
 
 ## Previously Discussed Content
